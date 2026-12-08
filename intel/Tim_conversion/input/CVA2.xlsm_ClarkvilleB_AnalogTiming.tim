@@ -1,0 +1,321 @@
+#------------------------------------------
+#  Version IGXLConv R2.00
+#  Date    Wed Feb 22 18:58:44 2012
+#------------------------------------------
+
+#[The information of conversion]
+#  Conversion Mode     = conv
+#  IGXL File           = C:\IGXLConv\CVA2.xlsm
+#  IGXL Pattern Folder = C:\IGXLConv\CVA1_pat
+#  IGXL ChannelMap     = DualMap
+#  IGXL Job            = ClarkvilleB
+#  Pin Relay File      = Pin_Relay_Define.xls
+#  Output Folder       = Programs
+#  BackUp Mode         = OFF
+#  Pattern Conversion  = ON
+#  TestClass Package   = Basic
+#  Final Expansion     = OFF
+#  STDF Mode           = ON
+#  Driver On Edge      = DriveData
+Version 2.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+Timing AnalogTiming_Time	# Mode Single
+{
+	CommonSection
+	{
+		Domain default
+		{
+			PeriodTable
+			{
+				
+				Period prd_wft_Analog { per_40; }
+				Period prd_wft_TSET1 { per_100; }
+			}
+			
+			Pin gpio_0
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				
+			}
+			Pin lanwake_n
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				
+			}
+			Pin jtag_tck
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@per_100*0.5,E1; D@per_100,E2;}}
+				{ 1 {U@per_100*0.5,E1; D@per_100,E2;}}				
+				}
+			}
+			Pin jtag_tdi
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin jtag_tdo
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin jtag_tms
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin lan_pwr_goodn
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin led0
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin led1
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin led2
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin pcie_clk_req
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin pcie_rstn
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin smb_clk
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@per_40*0.25,E1;}}
+				{ 1 {U@per_40*0.25,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin smb_dat
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}
+				{ L  {Z@0.0nS,E4;  L@per_40*0.5,E6;}}  
+				{ H  {Z@0.0nS,E4;  H@per_40*0.5,E5;}} 
+				{ X  {Z@0.0nS,E4;  X@per_40*0.5,E6;}} 				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}
+				{ L  {Z@0.0nS,E4;  L@per_40*0.5,E6;}}  
+				{ H  {Z@0.0nS,E4;  H@per_40*0.5,E5;}} 
+				{ X  {Z@0.0nS,E4;  X@per_40*0.5,E6;}} 				
+				}
+			}
+			Pin test_en
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1;}}
+				{ 1 {U@0.0nS,E1;}}				
+				}
+			}
+			Pin xtal1
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E1; D@per_40*0.5,E2;}}
+				{ 1 {U@0.0nS,E1; D@per_40*0.5,E2;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E1; D@per_40*0.5,E2;}}
+				{ 1 {U@0.0nS,E1; D@per_40*0.5,E2;}}				
+				}
+			}
+			Pin xtal2
+			{
+				DefaultState=S;
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@0.0nS,E4;}}
+				{ 1 {U@0.0nS,E4;}}
+				{ L {Z@0.0nS,E4;}}  
+				{ H {Z@0.0nS,E4;}} 
+				{ X {Z@0.0nS,E4;}} 					
+				}
+				
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@0.0nS,E4;}}
+				{ 1 {U@0.0nS,E4;}}
+				{ L {Z@0.0nS,E4;}}  
+				{ H {Z@0.0nS,E4;}} 
+				{ X {Z@0.0nS,E4;}} 				
+				}
+			}
+			Pin MDI_P
+			{
+				DefaultState=S;
+				
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@per_40*0.25,E1;D@30.0nS,E2;}}
+				{ 1 {U@per_40*0.25,E1;D@30.0nS,E2;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@per_40*0.25,E1;D@30.0nS,E2;}}
+				{ 1 {U@per_40*0.25,E1;D@30.0nS,E2;}}				
+				}
+			}
+			Pin MDI_N
+			{
+				WaveformTable wft_Analog
+				{
+				{ 0 {D@per_40*0.25,E1;D@30.0nS,E2;}}
+				{ 1 {U@per_40*0.25,E1;D@30.0nS,E2;}}				
+				}
+				WaveformTable wft_TSET1
+				{
+				{ 0 {D@per_40*0.25,E1;D@30.0nS,E2;}}
+				{ 1 {U@per_40*0.25,E1;D@30.0nS,E2;}}				
+				}
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,880 @@
+Version 2.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+## Mode default or Single
+Timing IntcScanTiming_Time
+{
+	CommonSection
+	{
+		Domain default
+		{
+			PeriodTable {
+				Period tp1 {per_40;}
+				Period tp2 {per_40;}
+				Period tp3 {per_40;}
+				Period tp4 {per_10;}
+				Period tp5 {per_40;}
+				Period tp6 {per_40;}
+				Period tp7 {per_40;}
+				Period tp8 {per_40;}
+				Period tp9 {per_8;}
+				Period tp10 {per_16;}
+			}
+			#GPIO_0 LAN_PWR_GOODN REG_PD_CTRL SVR_OUT XTAL2 RSET MDI_P0 MDI_N0 MDI_P1 MDI_N1 MDI_P2 MDI_N2 MDI_P3 MDI_N3 SMB_CLK SMB_DAT JTAG_TMS JTAG_TDO KMRN_T_P KMRN_T_N KMRN_R_P KMRN_R_N PE_CLKP PE_CLKN PCIE_CLK_REQ SVR_GATE DVDDL_GATE_CAP SVR_LOAD_GATE MDI_MUX_SEL VTT_GATE VTERMS5 VTERMS3 NC0 NC1 NC2
+			Pin all_dig_in
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+			#LED2,LED0,LED1
+			Pin led0
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@5nS,E5;}}
+					{L {Z@0nS,E1; L@5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@3.5nS,E5;}}
+					{L {Z@0nS,E1; L@3.5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@6nS,E5;}}
+					{L {Z@0nS,E1; L@6nS,E6;}} #E5;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+			
+			Pin led2
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0.333*per_40,E5;}}
+					{L {Z@0nS,E1; L@0.333*per_40,E6;}} #E5;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@5nS,E5;}}
+					{L {Z@0nS,E1; L@5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@3.5nS,E5;}}
+					{L {Z@0nS,E1; L@3.5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@6nS,E5;}}
+					{L {Z@0nS,E1; L@6nS,E6;}} #E5;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+			
+			Pin led1
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@10nS,E5;}}
+					{L {Z@0nS,E1; L@10nS,E6;}} #E5;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@5nS,E5;}}
+					{L {Z@0nS,E1; L@5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@0nS,E5;}}
+					{L {Z@0nS,E1; L@0nS,E6;}} #E5;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@30nS,E5;}}
+					{L {Z@0nS,E1; L@30nS,E6;}} #E5;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@3.5nS,E5;}}
+					{L {Z@0nS,E1; L@3.5nS,E6;}} #E5;}}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{X {Z@0nS,E1;}}
+					{H {Z@0nS,E1; H@6nS,E5;}}
+					{L {Z@0nS,E1; L@6nS,E6;}} #E5;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET2	40.E-09	PCIE_RSTn	RH	20.E-09	30.E-09	Edge	10.E-09	
+
+#in intelscanpatterns_new changed 0 to N for negative pulse in TSET2 vectors only
+#changed 0 to N in wft2
+#changed timing on 1 in wft2 to eliminate useless second U
+#added 0 from wft3 to wft2 - it is never called
+#added N from wft2 to all other wft* - it is never called - changed per_40 to appropriate per_* just for show
+#N only occurs as "1N" in TSET2
+#The following corrections can then be made to timing   to correct for wavetable32
+#for TSET1,2-10 the timing for E1-4 defined for N   can be changed to match E1-4 for 0 and 1 as   N will never be called
+#for TSET2 as "0" is not called changed 0 [1] E2 to the value for N [1] E2 and 0 [2] E4 to the value for N [2] E4
+			Pin pcie_rstn
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@15nS,E2;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## RO
+					{1 {U@20nS,E1; }}
+					{0 {D@20nS,E1;}}
+					{N {D@20nS,E1; U@30nS,E2;}}
+				}				
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@20nS,E2;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@5nS,E2;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@20nS,E2;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@20nS,E2;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@20nS,E2;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@20nS,E2;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@4nS,E2;}}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{N {D@0nS,E1; U@8nS,E2;}} #changed from 8S to 8nS. maybe typo
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET1	30.E-09	LANWAKE_N	RL	20.E-09	30.E-09	Edge	10.E-09	
+#TSET2	40.E-09	LANWAKE_N	RL	20.E-09	30.E-09	Edge	10.E-09	
+#TSET5	40.E-09	LANWAKE_N	RL	34.E-09	38.E-09	Edge	0		
+#TSET6	40.E-09	LANWAKE_N	RL	 2.E-09	 6.E-09	Edge	30.E-09	
+#TSET9	8.E-09	LANWAKE_N	RL	 4.E-09	 8.E-09	Edge	3.5E-09	
+
+#in intelscanpatterns_new changed 1 to P for positive pulse in TSET1,2,5,6,9 vectors only
+#changed 1 to P in wft1,2,5,6,9
+#changed timing on 0 in wft1,2,5,6,9 to eliminate useless second D
+#added 1 from wft3 to wft1,2,5,6,9 - it is never called
+#added P from wft2 to wft3,4,7,8,10 - it is never called
+#changed per_* to appropriate per_* for copied 1 & P just for show
+#wft1 has some per_40 that I think should have been per_40 so I changed them
+#1 only occurs as "10" in TSET7 and TSET10 and this is the only data sequence for TSET7 and TSET10 
+			Pin lanwake_n
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }#change "1" E1 and E3 to the same as for "0" and "P" as it is never called in this timing set anyway
+					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }#change "1" E1 and E3 to the same as for "0" and "P" as it is never called in this timing set anyway
+					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1; }}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }#change "0" to E1 and E3 to make event definition more simple
+#change "P" E1 and E3 to the same as for "0" as "0" is the only pattern data ever called for TSET3
+					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }#"P" does not occur in wft4 change E1-4 for P to the E1-4 values of "0" "1"
+                                        ## NRZ
+					{P {U@0nS,E1; D@5nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }#wft5 never has a "1" changed "1" E1 E3 to be the same as "0" E1 E3
+					## RZ
+					{P {U@34nS,E1; D@38nS,E2;}}
+					{1 {U@34nS,E1;}}
+					{0 {D@34nS,E1; }}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }#wft5 never has a "1" changed "1" E1 E3 to be the same as "0" E1 E3
+					## RZ
+					{P {U@2nS,E1; D@6nS,E2;}}
+					{1 {U@2nS,E1;}}
+					{0 {D@2nS,E1; }}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }#"P" does not occur in wft7 change E1-4 for P to the E1-4 values of "0" "1"
+					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }#"P" does not occur in wft8 change E1-4 for P to the E1-4 values of "0" "1"
+					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft9
+#wft9 never has a "1" changed "1" E1 E3 to be the same as "0" E1 E3
+				{
+					{ N {  } }				
+					## RZ
+					{P {U@4nS,E1; D@8nS,E2;}}
+					{1 {U@4nS,E1;}}
+					{0 {D@4nS,E1; }}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }#"P" does not occur in wft10 change E1-4 for P to the E1-4 values of "0" "1"
+					## NRZ
+					{P {U@0nS,E1; D@8nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET3	40.E-09	JTAG_TCK	RL	20.E-09	30.E-09	Edge	10.E-09	
+
+#JTAG_TCK is always 1 for timing set 3
+#JTAG_TCK is always 0 & 1  for timing set 1
+#JTAG_TCK is always 0  for timing sets 2,4,5,6,7,8,9,10
+#changed 1 to P in timing sets 3
+			Pin jtag_tck
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@15nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1; }}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }                                        ## NRZ
+					{P {U@0nS,E1; D@5nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@4nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1; }}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@8nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET1	30.E-09	JTAG_TDI	RL	20.E-09	30.E-09	Edge	10.E-09	
+#TSET2	40.E-09	JTAG_TDI	RL	20.E-09	30.E-09	Edge	10.E-09	
+#TSET3	40.E-09	JTAG_TDI	RL	20.E-09	30.E-09	Edge	10.E-09	
+
+#JTAG_TDI is 0 & 1 for timing sets 1
+#JTAG_TDI is always 0 for timing sets 2,3
+#JTAG_TDI is always 0  for timing sets 4,5,6,7,8,9,10
+#changed 1 to P in timing sets 1,2,3
+			Pin jtag_tdi
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1; }}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1; }}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }                                        ## NRZ
+					{P {U@0nS,E1; D@5nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@4nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1; }}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@8nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET1	30.E-09	TEST_EN		RL	20.E-09	30.E-09	Off			
+#TSET2	40.E-09	TEST_EN		RL	20.E-09	30.E-09	Off			
+#TSET7	40.E-09	TEST_EN		RL	28.E-09	36.E-09	Off			
+#TSET8	40.E-09	TEST_EN		RL	 4.E-09	12.E-09	Off			
+#TSET10	16.E-09	TEST_EN		RL	 8.E-09	16.E-09	Off			
+
+#TEST_EN is always 1 for timing sets 7,8,10
+#TEST_EN is 01 10 00 11 in timing sets 1,2
+#TEST_EN is always 0 for timing sets 4,5,6,10
+#TEST_EN is always 0 & 1 for timing set 3
+#changed 1 to P in timing sets 1,2,7,8,10
+			Pin test_en
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## RZ
+					{P {U@20nS,E1; D@30nS,E2;}}
+					{1 {U@20nS,E1;}}
+					{0 {D@20nS,E1; }}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }                                        ## NRZ
+					{P {U@0nS,E1; D@5nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@20nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## RZ
+					{P {U@28nS,E1; D@38nS,E2;}}
+					{1 {U@28nS,E1;}}
+					{0 {D@28nS,E1;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## RZ
+					{P {U@4nS,E1; D@12nS,E2;}}
+					{1 {U@4nS,E1;}}
+					{0 {D@4nS,E1;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@4nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1; }}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## RZ
+					{P {U@8nS,E1; D@16nS,E2;}}
+					{1 {U@8nS,E1;}}
+					{0 {D@8nS,E1;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+
+#TSET1	30.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET3	40.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET5	40.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET6	40.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET7	40.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET8	40.E-09	XTAL1		RL	 1.E-09	22.E-09	Off			
+#TSET9	8.E-09	XTAL1		RL	 1.E-09	 5.E-09	Off			
+#TSET10	16.E-09	XTAL1		RL	 1.E-09	 9.E-09	Off			
+
+#XTAL1 is always 1 for timing sets 3,5,6,7,8,9,10
+#XTAL1 is 01 10 00 11 in timing set 1
+#XTAL1 is always 0 for timing sets 2,4
+#changed 1 to P in timing sets 1,3,5,6,7,8,9,10
+			Pin xtal1
+			{
+				WaveformTable wft1
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1;}}
+				}
+				WaveformTable wft2
+				{
+					{ N {  } }					## NRZ
+					{P {U@0nS,E1; D@per_40*0.5,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1; }}
+				}
+				WaveformTable wft3
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1;}}
+				}
+				WaveformTable wft4
+				{
+					{ N {  } }                                        ## NRZ
+					{P {U@0nS,E1; D@5nS,E2;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				}
+				WaveformTable wft5
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1; }}
+				}
+				WaveformTable wft6
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1; }}
+				}
+				WaveformTable wft7
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1;}}
+				}
+				WaveformTable wft8
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@22nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1;}}
+				}
+				WaveformTable wft9
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@5nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1; }}
+				}
+				WaveformTable wft10
+				{
+					{ N {  } }					## RZ
+					{P {U@1nS,E1; D@9nS,E2;}}
+					{1 {U@1nS,E1;}}
+					{0 {D@1nS,E1;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+		}
+	}
+} #this is the end of FastIntcScanTiming_Time 1

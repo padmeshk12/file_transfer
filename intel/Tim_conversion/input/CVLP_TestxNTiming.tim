@@ -1,0 +1,151 @@
+Version 2.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+## Mode default or Single
+Timing TestxNTiming_Time
+{
+	CommonSection
+	{
+	#	DefaultWaveformShapeMap
+	#	{
+	#		wfRL0    { D, E1; D, E2; }
+	#		wfRL1    { U, E1; D, E2; }
+	#		wfRH0    { D, E1; U, E2; }
+	#		wfRH1    { U, E1; U, E2; }
+	#		wfNR0    { D, E1; }
+	#		wfNR1    { U, E1; }
+	#		wfROFF0  { D, E1; Z, E2; }
+	#		wfROFF1  { U, E1; Z, E2; }
+	#		wfSBL0   { D, E1; D, E2; D, E3; }
+	#		wfSBL1   { D, E1; U, E2; D, E3; }
+	#		wfSBH0   { U, E1; D, E2; U, E3; }
+	#		wfSBH1   { U, E1; U, E2; U, E3; }
+	#		wfSBC0   { U, E1; D, E2; U, E3; }
+	#		wfSBC1   { D, E1; U, E2; D, E3; }
+	#		wfL      { Z, E4; L, E6; }
+	#		wfH      { Z, E4; H, E5; }
+	#		wfZ      { Z, E4; T, E6; }
+	#		wfLwstrb { Z, E4; l, E5; x, E6; }
+	#		wfHwstrb { Z, E4; h, E5; x, E6; }
+	#		wfZwstrb { Z, E4; t, E5; x, E6; }
+	#		wfX      { Z, E4; X, E5; }
+	#		wfDrOnOff{ P, E4; Z, E2; }
+	#		wfDrOn   { P, E4; }
+	#		wfDrOff  { Z, E4; }
+	#	}
+
+		Domain default
+		{
+			PeriodTable
+			{
+				Period prd_wft1 { per_40; }
+			}
+
+		#	Pin ALL_IOPINS
+		#	{
+		#		DefaultState=S;
+		#		WaveformTable wft1
+		#		{
+		#			{ N {  } }					## NO EVENT
+		#			{ 0/1/L/H/Z/X { } }
+		#		}
+		#	}
+			#IO
+			Pin gpio_0
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+				                        {1 {U@per_40*0.0025,E1;}}                   
+                                        {0 {D@per_40*0.0025,E1;}}                   
+                                        {H {Z@0.0nS,E1; H@per_40*0.9,E5;}} 
+                                        {L {Z@0.0nS,E1; L@per_40*0.9,E6;}} 
+                                        {Z {Z@0.0nS,E1; T@per_40*0.9,E5;}} 
+                                        {X {Z@0.0nS,E1; X@per_40*0.9,E5;}}	
+					
+				#	{ N {  } }					## PAT NR
+				#	{ 0/1 { wfNR0/wfNR1 { per_40*0.0025; } } }
+				#	{ L/H/Z { wfL/wfH/wfZ { 0nS, per_40*0.9; } } }
+				#	{ X { wfX { 0nS, 36nS; } } }
+				}
+			}
+			#lanwake_n,jtag_tdi,jtag_tms,led0,led1,led2,pcie_clk_req,smb_dat,smb_clk
+			Pin testxN_TimGrpIO
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+				                        {1 {U@0.0nS,E1;}}                   
+                                        {0 {D@0.0nS,E1;}}                   
+                                        {H {Z@0.0nS,E1; H@per_40*0.6,E5;}} 
+                                        {L {Z@0.0nS,E1; L@per_40*0.6,E6;}} 
+                                        {Z {Z@0.0nS,E1; T@per_40*0.6,E5;}} 
+                                        {X {Z@0.0nS,E1; X@per_40*0.6,E5;}}				
+				#	{ N {  } }					## PAT NR
+				#	{ 0/1 { wfNR0/wfNR1 { 0nS; } } }
+				#	{ L/H/Z { wfL/wfH/wfZ { 0nS, per_40*0.6; } } }
+				#	{ X { wfX { 0nS, per_40*0.6; } } }
+				}
+			}
+			#IN
+			Pin pcie_rstn
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+					 {1 {U@per_40*0.0025,E1;}}                   
+                     {0 {D@per_40*0.0025,E1;}}    
+					#{ N {  } }					## PAT NR
+					#{ 0/1 { wfNR0/wfNR1 { per_40*0.0025; } } }
+					#{ L/H/Z { } }
+					#{ X { } }
+				}
+			}
+			Pin xtal1
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+					{1 {U@per_40*0.5,E1; D@per_40*1.0,E2;}}                   
+                    {0 {D@0.0nS,E1;}}
+					#{ N {  } }					## PAT NR
+					#{ 0/1 { wfRL0/wfRL1 { per_40*0.5, per_40*1.0; } } }
+					#{ L/H/Z { } }
+					#{ X { } }
+				}
+			}
+			#pe_clkp,kmrn_r_p,pe_clkn,kmrn_r_n,lan_pwr_goodn,test_en,jtag_tck
+			Pin testxN_TimGrpIn
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+					{1 {U@0.0nS,E1;}}                   
+                    {0 {D@0.0nS,E1;}} 
+                    {X {Z@0.0nS,E1;}}						
+					#{ N {  } }					## PAT NR
+				    #{ 0/1 { wfNR0/wfNR1 { 0nS; } } }
+					#{ L/H/Z { } }
+					#{ X { } }
+				}
+			}
+			#OUT
+			#kmrn_t_p ,kmrn_t_n,jtag_tdo
+			Pin testxN_TimGrpOut
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+					{H {Z@0.0nS,E1; H@per_40*0.9,E5;}} 
+                    {L {Z@0.0nS,E1; L@per_40*0.9,E6;}} 
+                    {Z {Z@0.0nS,E1; T@per_40*0.9,E5;}} 
+                    {X {Z@0.0nS,E1; X@per_40*0.9,E5;}}
+					#{ N {  } }					## PAT NR
+					#{ 0/1 { } }
+					#{ L/H/Z { wfL/wfH/wfZ { 0nS, per_40*0.9; } } }
+					#{ X { wfX { 0nS, per_40*0.9; } } }
+				}
+			}
+		}
+	}
+}

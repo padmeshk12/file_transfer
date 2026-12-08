@@ -1,0 +1,101 @@
+Version 2.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+Timing ResetTiming_Time
+{
+	CommonSection
+	{
+		Domain default
+		{
+			PeriodTable {
+				Period tp1 {100nS;}
+				Period tp2 {100nS;}
+				Period tp3 {100nS;}
+				Period tp4 {100nS;}
+				Period tp5 {100nS;}
+				Period tp6 {100nS;}
+				Period tp7 {100nS;}
+				Period tp8 {100nS;}
+				Period tp9 {100nS;}
+				Period tp10 {100nS;}
+			}
+			Pin ALL_IOPINS
+			{
+				WaveformTable wft1
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft2
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft3
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft4
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft5
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft6
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft7
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft8
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft9
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				WaveformTable wft10
+				{
+					## NRZ
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E2;}}
+				}
+				PinOptions 
+				{ 
+				  AT.Digital.dpin.WaveformTableMode = WaveformTableMode32; 
+				} 
+			}
+		}
+	}
+}

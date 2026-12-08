@@ -1,0 +1,456 @@
+#------------------------------------------
+#  Version IGXLConv R2.00
+#  Date    Wed Feb 22 18:58:44 2012
+#------------------------------------------
+
+#[The information of conversion]
+#  Conversion Mode     = conv
+#  IGXL File           = C:\IGXLConv\CVA2.xlsm
+#  IGXL Pattern Folder = C:\IGXLConv\CVA1_pat
+#  IGXL ChannelMap     = DualMap
+#  IGXL Job            = ClarkvilleB
+#  Pin Relay File      = Pin_Relay_Define.xls
+#  Output Folder       = Programs
+#  BackUp Mode         = OFF
+#  Pattern Conversion  = ON
+#  TestClass Package   = Basic
+#  Final Expansion     = OFF
+#  STDF Mode           = ON
+#  Driver On Edge      = DriveData
+Version 2.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+Timing AnalogLPEDTiming_Time	# Mode Single
+{
+	CommonSection
+	{
+		DefaultWaveformShapeMap
+		{
+			wfRL0    { D, E1; D, E2; }
+			wfRL1    { U, E1; D, E2; }
+			wfRH0    { D, E1; U, E2; }
+			wfRH1    { U, E1; U, E2; }
+			wfNR0    { D, E1; }
+			wfNR1    { U, E1; }
+			wfROFF0  { D, E1; Z, E2; }
+			wfROFF1  { U, E1; Z, E2; }
+			wfSBL0   { D, E1; D, E2; D, E3; }
+			wfSBL1   { D, E1; U, E2; D, E3; }
+			wfSBH0   { U, E1; D, E2; U, E3; }
+			wfSBH1   { U, E1; U, E2; U, E3; }
+			wfSBC0   { U, E1; D, E2; U, E3; }
+			wfSBC1   { D, E1; U, E2; D, E3; }
+			wfL      { Z, E4; L, E6; }
+			wfH      { Z, E4; H, E5; }
+			wfZ      { Z, E4; T, E6; }
+			wfLwstrb { Z, E4; l, E5; x, E6; }
+			wfHwstrb { Z, E4; h, E5; x, E6; }
+			wfZwstrb { Z, E4; t, E5; x, E6; }
+			wfX      { Z, E4; X, E5; }
+			wfDrOnOff{ P, E4; Z, E2; }
+			wfDrOn   { P, E4; }
+			wfDrOff  { Z, E4; }
+		}
+
+		Domain default
+		{
+			PeriodTable
+			{
+				Period prd_Analog { per_40; }
+				Period prd_TSET1 { per_100; }
+			}
+
+			Pin ALL_IOPINS
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## NO EVENT
+					{ 0/1/L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## NO EVENT
+					{ 0/1/L/H/Z/X { } }
+				}
+			}
+			Pin gpio_0
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin lanwake_n
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin jtag_tck
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT RL
+					{ 0/1 { wfRL0/wfRL1 { per_100 * 0.5, per_100; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin jtag_tdi
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { wfDrOff/wfDrOff/wfDrOff/wfDrOff { 0.0S; } } }
+				}
+			}
+			Pin jtag_tdo
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { wfL/wfH/wfZ/wfX { 0.0S, per_100 * 0.9; } } }
+				}
+			}
+			Pin jtag_tms
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin lan_pwr_goodn
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin led0
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin led1
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin led2
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin pcie_clk_req
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin pcie_rstn
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin smb_clk
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { per_40 * 0.25; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin smb_dat
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+#					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { wfL/wfH/wfZ/wfX { 0.0S, per_40 * 0.5; } } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+#					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin test_en
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin xtal1
+			{
+				WaveformTableWithShapes wft_Analog
+				{
+					{ 0/1 { wfRL1/wfRL1 { 0.0S, per_40 * 0.25; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ 0/1 { wfRL1/wfRL1 { 0.0S, per_40 * 0.25; } } }
+					{ L/H/Z/X { } }
+				}
+				PinOptions 
+				{
+					 AT.Digital.dpin.FreeRun = Enable;
+#					 AT.Digital.dpin.SelfRunningFreeRun = Enable;
+#					 AT.Digital.dpin.PinSelfRunningFreeRunRate = per_40;
+				}
+			}
+			Pin xtal2
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## ALLLO STAY
+					{ 0/1 { wfDrOn/wfDrOn { 0.0S; } } }
+					{ L/H/Z/X { wfDrOff/wfDrOff/wfDrOff/wfDrOff { 0.0S; } } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## ALLLO STAY
+					{ 0/1 { wfDrOn/wfDrOn { 0.0S; } } }
+					{ L/H/Z/X { wfDrOff/wfDrOff/wfDrOff/wfDrOff { 0.0S; } } }
+				}
+			}
+			Pin pe_clkp
+			{
+				WaveformTableWithShapes wft_Analog
+				{
+					{ 0/1 { wfRL1/wfRL1 { 0.0S, per_10 * 0.5; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ 0/1 { wfRL1/wfRL1 { 0.0S, per_10 * 0.5; } } }
+					{ L/H/Z/X { } }
+				}
+				PinOptions 
+				{
+					 AT.Digital.dpin.SelfRunningFreeRun = Enable;
+					 AT.Digital.dpin.PinSelfRunningFreeRunRate = per_10;
+				}
+			}
+			Pin pe_clkn
+			{
+				WaveformTableWithShapes wft_Analog
+				{
+					{ 0/1 { wfRH1/wfRH1 { 0.0S, per_10 * 0.5; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ 0/1 { wfRH1/wfRH1 { 0.0S, per_10 * 0.5; } } }
+					{ L/H/Z/X { } }
+				}
+				PinOptions 
+				{
+					 AT.Digital.dpin.SelfRunningFreeRun = Enable;
+					 AT.Digital.dpin.PinSelfRunningFreeRunRate = per_10;
+				}
+			}
+			Pin kmrn_r_p
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin kmrn_r_n
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT NR
+					{ 0/1 { wfNR0/wfNR1 { 0.0S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin MDI_P
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT RL
+					{ 0/1 { wfRL0/wfRL1 { per_40 * 0.25, per_40*0.65; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT RL
+					{ 0/1 { wfRL0/wfRL1 { per_40 * 0.25, 0.000000026S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+			Pin MDI_N
+			{
+				DefaultState=S;
+				WaveformTableWithShapes wft_Analog
+				{
+					{ N {  } }					## PAT RH
+					{ 0/1 { wfRH0/wfRH1 { per_40 * 0.25, per_40*0.65; } } }
+					{ L/H/Z/X { } }
+				}
+				WaveformTableWithShapes wft_TSET1
+				{
+					{ N {  } }					## PAT RH
+					{ 0/1 { wfRH0/wfRH1 { per_40 * 0.25, 0.000000026S; } } }
+					{ L/H/Z/X { } }
+				}
+			}
+		}
+
+	}
+
+}

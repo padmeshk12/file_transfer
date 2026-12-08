@@ -1,0 +1,1013 @@
+#Timing File
+#
+#Version  "CATVert-W for T2000 R1.00 Build 090317"
+#Date     "May 21 18:01:04 2012"
+#TRF      "C:\Program Files (x86)\ADVANTEST\CATWGLTSS\data\CATVERT\trf\T2000DM250.trf"
+#WGL      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.wgl"
+#PAT      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.pat"
+#PXR      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.pxr"
+#PIN      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.pin"
+#PLIST    "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.plist"
+#SOC      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.soc"
+#TMAP     "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.tmap"
+#LEVEL    "NONE"
+#TCG      "D:\LSI\Clarkville\Clarkville_Pattern_Conversion\CVA2Wgl\intel_chain\Intel_chain_test.tcg"
+#
+
+Version 1.0;
+
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+Timing Intel_chain_testWaveform_Tim {
+ CommonSection {
+  Domain default {
+   PeriodTable {
+    Period gen_tp4_peri { 10nS; }
+    Period gen_tp1_peri { 40nS; }
+    Period gen_tp0_peri { 40nS; }
+    Period gen_tp2_peri { 40nS; }
+   }
+
+   Pin test_en {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+    }
+   }
+
+   Pin kmrn_r_n {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+   }
+
+   Pin kmrn_r_p {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+   }
+
+   Pin pe_clkn {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+   }
+
+   Pin pe_clkp {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+   }
+
+   Pin xtal1 {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@1nS,E2; D@22nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@1nS,E2; D@22nS,E3;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@1nS,E2; D@22nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@1nS,E2; D@22nS,E3;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+    }
+   }
+
+   Pin jtag_tms {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin pcie_clk_req {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin pcie_rstn {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {U@0S,E1; D@20nS,E2; U@30nS,E3;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {U@0S,E1;}}
+     {P {U@0S,E1; Z@20nS,E2; U@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin smb_dat {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin smb_clk {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin rset {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin lan_pwr_goodn {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin lanwake_n {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin gpio_0 {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin led2 {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin led1 {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin led0 {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin jtag_tdo {
+    DefaultState=Z;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin jtag_tdi {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin jtag_tck {
+    DefaultState=D;
+    WaveformTable gen_tp4_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@5nS,E6;}}
+     {H {Z@0S,E1; H@5nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {D@0S,E1; U@20nS,E2; D@30nS,E3;}}
+     {N {D@0S,E1;}}
+     {P {D@0S,E1; Z@20nS,E2; D@30nS,E3;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {0 {D@0S,E1;}}
+					{ N {  } }     {1 {U@0S,E1;}}
+     {N {}}
+     {P {Z@0S,E1;}}
+     {L {Z@0S,E1; L@10nS,E6;}}
+     {H {Z@0S,E1; H@10nS,E5;}}
+     {X {Z@0S,E1;}}
+     {Z {Z@0S,E1; T@10nS,E5;}}
+    }
+   }
+
+   Pin kmrn_t_n {
+    WaveformTable gen_tp4_Tim {
+     {L {L@5nS,E6;}}
+					{ N {  } }     {H {H@5nS,E5;}}
+     {X {}}
+     {Z {T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+   }
+
+   Pin kmrn_t_p {
+    WaveformTable gen_tp4_Tim {
+     {L {L@5nS,E6;}}
+					{ N {  } }     {H {H@5nS,E5;}}
+     {X {}}
+     {Z {T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+   }
+
+   Pin xtal2 {
+    WaveformTable gen_tp4_Tim {
+     {L {L@5nS,E6;}}
+					{ N {  } }     {H {H@5nS,E5;}}
+     {X {}}
+     {Z {T@5nS,E5;}}
+    }
+
+    WaveformTable gen_tp1_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp0_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+
+    WaveformTable gen_tp2_Tim {
+     {L {L@10nS,E6;}}
+					{ N {  } }     {H {H@10nS,E5;}}
+     {X {}}
+     {Z {T@10nS,E5;}}
+    }
+   }
+  }
+ }
+}

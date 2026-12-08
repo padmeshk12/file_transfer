@@ -1,0 +1,460 @@
+Version 1.0;
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+## Mode default or Single
+Timing SafTdfTiming_Time
+{
+	CommonSection
+	{
+		#DefaultWaveformShapeMap
+		#{
+		#	wfRL0    { D, E1; D, E2; }
+		#	wfRL1    { U, E1; D, E2; }
+		#	wfRH0    { D, E1; U, E2; }
+		#	wfRH1    { U, E1; U, E2; }
+		#	wfNR0    { D, E1; }
+		#	wfNR1    { U, E1; }
+		#	wfROFF0  { D, E1; Z, E2; }
+		#	wfROFF1  { U, E1; Z, E2; }
+		#	wfSBL0   { D, E1; D, E2; D, E3; }
+		#	wfSBL1   { D, E1; U, E2; D, E3; }
+		#	wfSBH0   { U, E1; D, E2; U, E3; }
+		#	wfSBH1   { U, E1; U, E2; U, E3; }
+		#	wfSBC0   { U, E1; D, E2; U, E3; }
+		#	wfSBC1   { D, E1; U, E2; D, E3; }
+		#	wfL      { Z, E4; L, E6; }
+		#	wfH      { Z, E4; H, E5; }
+		#	wfZ      { Z, E4; T, E6; }
+		#	wfLwstrb { Z, E4; l, E5; x, E6; }
+		#	wfHwstrb { Z, E4; h, E5; x, E6; }
+		#	wfZwstrb { Z, E4; t, E5; x, E6; }
+		#	wfX      { Z, E4; X, E5; }
+		#	wfDrOnOff{ P, E4; Z, E2; }
+		#	wfDrOn   { P, E4; }
+		#	wfDrOff  { Z, E4; }
+		#}
+
+		Domain default
+		{
+			PeriodTable
+			{
+				Period prd_wft1 { per_40; }
+			}
+
+			Pin gpio_0
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			
+			Pin jtag_tck
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{
+					{X {Z@0nS,E1;}}
+					{1 {U@per_40*0.375,E1; D@per_40*0.625,E2;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			
+			Pin jtag_tdi
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			
+			Pin jtag_tdo
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+				
+			}
+			
+			Pin jtag_tms
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}	
+			}
+			Pin kmrn_r_n
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin kmrn_r_p
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin kmrn_t_n
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin kmrn_t_p
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin lan_pwr_goodn
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin lanwake_n
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin led0
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin led1
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin led2
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_n0
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_n1
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_n2
+			{
+				DefaultState=S;
+                                WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_n3
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_p0
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_p1
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_p2
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin mdi_p3
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin pcie_clk_req
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin pcie_rstn
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin pe_clkn
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin pe_clkp
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin reg_pd_ctrl
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin rset
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin smb_clk
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin smb_dat
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin svr_out
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin test_en
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin xtal1
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+				       #{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+				       #{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			Pin xtal2
+			{
+				DefaultState=S;
+				WaveformTable wft1
+				{									
+					{X {Z@0nS,E1;}}
+					{1 {U@0nS,E1;}}
+					{0 {D@0nS,E1;}}
+					{H {Z@0nS,E1; H@per_40*0.3,E5;}}
+					{L {Z@0nS,E1; L@per_40*0.3,E6;}}
+				}
+			}
+			
+		}
+	}
+}	

@@ -1,0 +1,108 @@
+#Timing File
+#
+#Version  "CATVert-W for T2000 R2.00_BETA3 Build 120828"
+#Date     "Sep 10 19:25:18 2012"
+#TRF      "C:\Program Files\ADVANTEST\CATWGLTSS\data\CATVERT\trf\DM800MBPS.trf"
+#WGL      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.wgl"
+#PAT      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.pat"
+#PXR      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.pxr"
+#PIN      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.pin"
+#PLIST    "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.plist"
+#SOC      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.soc"
+#TMAP     "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.tmap"
+#LEVEL    "NONE"
+#TCG      "C:\Work\LSI\clarkville\LP_ULP_Patn\intel_csr_access\intel_csr_access.tcg"
+#
+
+Version 1.0;
+
+Import CVA2.xlsm_ClarkvilleB.pin;
+
+Timing intel_csr_access_read_chipid_ulp_Tim2 {
+ CommonSection {
+  Domain default{
+   PeriodTable {
+    Period prd_intel_csr_access_read_chipid_ulp_Tim2 { 10nS; }
+   }
+
+	 Pin AllPins_read_chipid{
+	 	DefaultState=D;
+    WaveformTable intel_csr_access_read_chipid_ulp_Tim2 {
+     {0 {D@0S,E1;}}
+     {1 {U@0S,E1;}}
+     {N {D@0S,E1;}}
+     {P {Z@0S,E1;}}
+     {X {Z@0S,E4;}}
+     {L {Z@0S,E4; L@5nS,E6;}}
+		 {H {Z@0S,E4; H@5nS,E5;}}
+     {Z {Z@0S,E4; T@5nS,E5;}}
+    }	 
+	 }
+
+#   Pin jtag_tck{
+#    DefaultState=D;
+#    WaveformTable intel_csr_access_read_chipid_Tim {
+#     {0 {D@0S,E1;}}
+#     {1 {U@0S,E1;}}
+#     {N {D@0S,E1;}}
+#     {P {U@0S,E1;}}
+#    }
+#   }
+#
+#   Pin jtag_tdi{
+#    DefaultState=D;
+#    WaveformTable intel_csr_access_read_chipid_Tim {
+#     {0 {P@0S,E1; D@1024nS*0.4674,E2;}}
+#     {1 {P@0S,E1; U@1024nS*0.4674,E2;}}
+#     {N {P@0S,E1;}}
+#     {P {P@0S,E1; Z@1024nS*0.4674,E2;}}
+#    }
+#   }
+#
+#   Pin jtag_tdo{
+#    WaveformTable intel_csr_access_read_chipid_Tim {
+#     {X {Z@0S,E4;}}
+#     {L {Z@0S,E4; L@0.9*1024nS,E6;}}
+#		 {H {Z@0S,E4; H@0.9*1024nS,E5;}}
+#     {Z {Z@0S,E4; T@0.9*1024nS,E5;}}
+#    }
+#   }
+#
+#   Pin jtag_tms{
+#    DefaultState=D;
+#    WaveformTable intel_csr_access_read_chipid_Tim {
+#     {0 {P@0S,E1; D@1024nS*0.4794,E2;}}
+#     {1 {P@0S,E1; U@1024nS*0.4794,E2;}}
+#     {N {P@0S,E1;}}
+#     {P {P@0S,E1; Z@1024nS*0.4794,E2;}}
+#    }
+#   }
+#   Pin pe_clkp
+#	 {
+#	 	WaveformTable intel_csr_access_read_chipid_Tim
+#	 	{
+#	 		{0 {U@0S,E1; D@5nS,E2;}}
+#	 		{1 {U@0S,E1; D@5nS,E2;}}
+#	 	}
+#	 	PinOptions 
+#	 	{
+#	 		 AT.Digital.dpin.SelfRunningFreeRun = Enable;
+#	 		 AT.Digital.dpin.PinSelfRunningFreeRunRate = 10nS;
+#	 	}
+#	 }
+#	 Pin pe_clkn
+#	 {
+#	 	WaveformTable intel_csr_access_read_chipid_Tim
+#	 	{
+#	 		{0 {D@0S,E1; U@5nS,E2;}}
+#	 		{1 {D@0S,E1; U@5nS,E2;}}
+#	 	}
+#	 	PinOptions 
+#	 	{
+#	 		 AT.Digital.dpin.SelfRunningFreeRun = Enable;
+#	 		 AT.Digital.dpin.PinSelfRunningFreeRunRate = 10nS;
+#	 	}
+#	 } 
+  }
+ }
+}
